@@ -1,0 +1,3 @@
+Welcome to the team7 wiki!
+
+We'll use this to host some of our more permanent documentation - Flow Charts, interface specs, etc. Or whatever else you feel like throwing on here. 
