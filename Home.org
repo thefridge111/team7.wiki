@@ -3,3 +3,6 @@ Welcome to the team7 wiki!
 We'll use this to host some of our more permanent documentation - Flow Charts, interface specs, etc. Or whatever else you feel like throwing on here. 
 
 Here (http://nerds.inn.org/2014/05/19/applying-git-to-github-wikis) is a great link to help organize the wiki. It looks like we can treat this as a git repo in its own right and structure it as such. If you get a bee in your bonnet you can draft a sidebar as he describes or we'll wait till we get a few pages. Either way, I would pull this wiki down as a git repo to your pc (in a different directory than the project root) and create docs that way. Its actually pretty convenient. 
+
+
+Handy cheat sheet: Mastering markdown -- https://guides.github.com/features/mastering-markdown/
